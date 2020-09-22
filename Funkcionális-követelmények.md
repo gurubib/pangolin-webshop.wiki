@@ -5,5 +5,8 @@
 * A felhasználóknak kell tudni egyenleget ellenőrizni, feltölteni. (+)
 * A felhasználóknak el kell tudni távolról érni az áruházat egy böngésző segítségével.
 
+_(+) Az általunk hozzáadott, opcionális funkcionális követelmények._
+
 ***
-(+) Az általunk hozzáadott, opcionális funkcionális követelmények.
+
+![](https://github.com/gurubib/pangolin-webshop/blob/master/img/functional_requirements.png?raw=true)
