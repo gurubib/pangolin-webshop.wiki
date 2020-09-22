@@ -1,3 +1,4 @@
+### Követelmények
 * A felhasználóknak kell tudni regisztrálni és belépni.
 * A felhasználóknak kell tudni CAFF fájlt feltölteni, letölteni, keresni.
 * A felhasználóknak kell tudni CAFF fájlhoz megjegyzést hozzáfűzni.
@@ -9,4 +10,5 @@ _(+) Az általunk hozzáadott, opcionális funkcionális követelmények._
 
 ***
 
+### Use-case diagram
 ![](https://github.com/gurubib/pangolin-webshop/blob/master/img/functional_requirements.png?raw=true)
