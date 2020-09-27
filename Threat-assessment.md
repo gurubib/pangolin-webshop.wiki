@@ -22,7 +22,7 @@ Az alkalmazás központi funkcionalitása a _CAFF_ fájlok kereskedése. Ehhez a
 
 A felhasználók az egyes termékeknél, vagyis _CAFF_ fájloknál megtekinthetnek egy előnézetet a böngészőben. Ezt egy külön előnézet generáló komponens fogja elkészíteni, ami ezáltal szintén hozzáfér a fájlrendszerhez, ahol a fájlok találhatóak.
 
-A webáruház lényegi funkcionalitását, vagyis a fájlok keresését, vásárlását és a kommentek írását a webáruház komponens fogja szolgáltatni, ami együttműködik egy a fájlok adatait (és a hozzájuk tartozó kommenteket) tároló adatbázissal.
+A webáruház lényegi funkcionalitását, vagyis a fájlok keresését, vásárlását és a kommentek írását az áruház komponens fogja szolgáltatni, ami együttműködik egy a fájlok adatait (és a hozzájuk tartozó kommenteket) tároló adatbázissal.
 
 // Ezt nem tudjuk még, hogy mennyire kell részletezni, de írok ide is
 
