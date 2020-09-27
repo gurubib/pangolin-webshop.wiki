@@ -10,13 +10,13 @@ Három fajta _asset_-et különböztetünk meg:
 * Emberi
 * Logikai
 
-Ezalapján a felbontás alapján elkezdhetjük meghatározni a rendszer különböző részeit, méghozzá a _use-case_-ekből kiindulva.
+Ez alapján a felbontás alapján elkezdhetjük meghatározni a rendszer különböző részeit, méghozzá a _use-case_-ekből kiindulva.
 
 A fizikai _asset_-ek csoportjába tartoznak a hardver eszközök, mind például a szerver gép, amin a szoftverek futni fognak, valamint a hálózati eszközök, amik biztosítják a távoli elérését a rendszernek.
 
 A fent említettek alapján egyféle emberi _asset_-et állapíthatunk meg, a **felhasználót**.
 
-A logikai _asset_-ek meghatározásához az adatfolyam végiggondolása a célszerű, hiszen ennek segítségével tudjuk meghatározni az egyes funkciókat megvalósító komponenseket. A felhasználó a rendszert egy böngészőben futó kliens segítségével érheti el. Annak érdekében, hogy a felhasználók biztonságosan használhassák az alkalmazást, minden funkció bejelentkezéshez kötött. Ebből kifolyólag mindenképp szükség van egy az authentikációt végző komponensre. Ezt a komponenst támogatnia kell egy olyan alrendszernek, ami kezeli a felhasználói adatokat együttműködve egy adatbázissal, ahol az adatok tárolása történik. A regisztrációt is ez a komponens végzi.
+A logikai _asset_-ek meghatározásához az adatfolyam végig gondolása a célszerű, hiszen ennek segítségével tudjuk meghatározni az egyes funkciókat megvalósító komponenseket. A felhasználó a rendszert egy böngészőben futó kliens segítségével érheti el. Annak érdekében, hogy a felhasználók biztonságosan használhassák az alkalmazást, minden funkció bejelentkezéshez kötött. Ebből kifolyólag mindenképp szükség van egy az authentikációt végző komponensre. Ezt a komponenst támogatnia kell egy olyan alrendszernek, ami kezeli a felhasználói adatokat együttműködve egy adatbázissal, ahol az adatok tárolása történik. A regisztrációt is ez a komponens végzi.
 
 Az alkalmazás központi funkcionalitása a _CAFF_ fájlok kereskedése. Ehhez a felhasználóknak tudniuk kell feltölteni illetve letölteni ilyen fájlokat, valamint a rendszernek ezeket el kell tárolnia. Ezt egy fájlkezelő komponens fogja megvalósítani, aminek együtt kell működnie egy fájlrendszerrel a fájlok permanens tárolásához.
 
