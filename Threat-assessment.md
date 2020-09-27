@@ -27,3 +27,18 @@ A webáruház lényegi funkcionalitását, vagyis a fájlok keresését, vásár
 // Ezt nem tudjuk még, hogy mennyire kell részletezni, de írok ide is
 
 Az utolsó komponens a pénzügyekért lesz felelős, hiszen a felhasználóknak rendelkezniük kell egyenleggel, annak érdekében, hogy vásárolni tudjanak és ezt az egyenlegüket ellenőrizni, valamint feltölteni kell hogy tudják, ehhez egy újabb adatbázissal támogatott komponensre van szükség.
+
+[adatfolyam ábra helye]
+
+## Támadó modell kidolgozása
+
+A modell kidolgozásához a fent említett _asset_-ekből célszerű kiindulni, vagyis azok gyengeségeiből. A _STRIDE_ keretrendszer segítségével rendszerezhetjük a veszélyforrásokat.
+
+Az egyes veszélyforrások mellé, ún. _abuse-case_-eket sorolunk fel, amelyek támadási szcenáriók.
+
+* **Megszemélyesítés** - A támadó megpróbálhat egy valódi felhasználó nevében eljárni és különböző műveleteket végezni, például a felhasználó kárára CAFF fájlokat vásárolni, amit utána a támadó tölt le. Ekkor a támadó lehet külső szereplő is, de akár egy másik felhasználó is. Előfordulat továbbá olyan is, hogy más felhasználó nevében tölt fel fájlokat, és árusítja azokat. Valamint megszemélyesítés lehet más nevében való komment hagyása is.
+* **Hamisítás** - 
+* **Tevékenység letagadása** - Egy adott vásárlást a támadó megpróbálhat letagadni, így esetleg a fizetési kötelezettség alól kibújni.
+* **Információ szivárgás** - Érintheti a belső folyamatokat, a tárolt adatokat és adatfolyamokat.
+* **Szolgáltatás-megtagadás** - A támadók megpróbálhatják a webszervert rengeteg kéréssel rövid időn belül bombázni, így elérhetetlenné téve azt. Rosszabb esetben a szerver túrtelhelése annak leállásához is vezethet.
+* **Jogosultsági szint emelése** - Esetünkben csupán egy darab jogosultsági szint létezik, így új, emelt szintre nem lehet lépni
