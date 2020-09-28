@@ -29,7 +29,7 @@ A webáruház lényegi funkcionalitását, vagyis a fájlok keresését, vásár
 Az utolsó komponens a pénzügyekért lesz felelős, hiszen a felhasználóknak rendelkezniük kell egyenleggel, annak érdekében, hogy vásárolni tudjanak és ezt az egyenlegüket ellenőrizni, valamint feltölteni kell hogy tudják, ehhez egy újabb adatbázissal támogatott komponensre van szükség.
 
 ### Adatfolyam ábra
-![](https://github.com/gurubib/pangolin-webshop/blob/master/img/pangolin-data-flow-diagram.png?raw=true)
+![](https://github.com/gurubib/pangolin-webshop/blob/master/img/pangolin-data-flow-diagram.jpg?raw=true)
 
 ## Támadó modell kidolgozása
 
