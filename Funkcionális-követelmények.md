@@ -1,11 +1,14 @@
 ### Követelmények
-* A felhasználóknak kell tudni regisztrálni és belépni.
-* A felhasználóknak kell tudni CAFF fájlt feltölteni, letölteni, keresni.
-* A felhasználóknak kell tudni CAFF fájlhoz megjegyzést hozzáfűzni.
-* A felhasználóknak el kell tudni távolról érni az áruházat egy böngésző segítségével.
+A felhasználóknak:
+* kell tudni regisztrálni és belépni.
+* kell tudni CAFF fájlt feltölteni, letölteni, keresni.
+* kell tudni CAFF fájlhoz megjegyzést hozzáfűzni.
+* el kell tudni távolról érni az áruházat egy böngésző segítségével.
 
-* Az adminisztrátoroknak kell tudni felhasználók adatait módosítani.
-* Az adminisztrátoroknak kell tudni felhasználók fiókjait törölni.
+Az adminisztrátoroknak:
+* kell tudni felhasználók adatait módosítani.
+* kell tudni felhasználók fiókjait törölni.
+* minden olyan funkciót el kell tudni érniük, amit egy normál felhasználó elér.
 
 
 ***
