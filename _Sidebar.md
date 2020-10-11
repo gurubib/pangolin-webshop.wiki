@@ -12,4 +12,4 @@
 
 # Tesztelési terv
 
-TODO
+1. [[Tesztelési terv]]
