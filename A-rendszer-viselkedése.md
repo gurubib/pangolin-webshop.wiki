@@ -3,6 +3,16 @@ Ez a szekció hivatott ismertetni a rendszer funkcionalitásához tartozó visel
 # Szekvencia diagramok
 ## Regisztráció
 
+## Bejelentkezés
+
 ## Felhasználói adatok módosítása
 
 ## Felhasználó törlése
+
+## CAFF fájl keresése
+
+## CAFF fájl feltöltése
+
+## CAFF fájl leltöltése
+
+## CAFF fájlhoz megjegyzés írása
