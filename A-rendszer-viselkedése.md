@@ -2,13 +2,13 @@ Ez a szekció hivatott ismertetni a rendszer funkcionalitásához tartozó visel
 
 # Szekvencia diagramok
 ## Regisztráció
-
+![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/registration.png?raw=true)
 ## Bejelentkezés
 
 ## Felhasználói adatok módosítása
-
+![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/edit-user-data.png?raw=true)
 ## Felhasználó törlése
-
+![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/delete-user.png?raw=true)
 ## CAFF fájl keresése
 
 ## CAFF fájl feltöltése
