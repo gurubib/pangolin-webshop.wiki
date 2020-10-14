@@ -12,7 +12,7 @@ Ez a szekció hivatott ismertetni a rendszer funkcionalitásához tartozó visel
 ## CAFF fájl keresése
 
 ## CAFF fájl feltöltése
-
+![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/upload_CAFF.png?raw=true)
 ## CAFF fájl leltöltése
 
 ## CAFF fájlhoz megjegyzés írása
