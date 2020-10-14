@@ -10,9 +10,10 @@ Ez a szekció hivatott ismertetni a rendszer funkcionalitásához tartozó visel
 ## Felhasználó törlése
 ![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/delete-user.png?raw=true)
 ## CAFF fájl keresése
-
+![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/search_CAFF.png?raw=true)
 ## CAFF fájl feltöltése
 ![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/upload_CAFF.png?raw=true)
 ## CAFF fájl leltöltése
-
+![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/download_CAFF.png?raw=true)
 ## CAFF fájlhoz megjegyzés írása
+![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/comment_on_CAFF.png?raw=true)
