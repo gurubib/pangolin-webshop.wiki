@@ -2,18 +2,21 @@ Ez a szekció hivatott ismertetni a rendszer funkcionalitásához tartozó visel
 
 # Szekvencia diagramok
 ## Regisztráció
-![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/registration.png?raw=true)
-## Bejelentkezés
-...
-## Felhasználói adatok módosítása
 
 A regisztráció folyamatát egy felhasználó tudja kezdeményezni egy regisztrációs kéréssel. A kérés beérkezik a felhaszhnálói adatkezelőhöz. Itt nem történik szerep ellenőrzés, hiszen új felhasználóról van szó, és regisztrálni bárki regisztrálhat. A felhasználói adatkezelő az új felhasználó regisztrációját végrehatja, és ennek a kimenetelétől függően vagy hibával, vagy a siker nyugtázásával tér vissza a felhasználóhoz.
+
+![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/registration.png?raw=true)
+
+## Bejelentkezés
+...
+
+## Felhasználói adatok módosítása
+
+A felhasználói adatok módosítását kezdeményező kérés a felhasználói adatkezelőhöz érkezik be. Először itt megtörténik a szerepek ellenőrzése, vagyis, hogy a felhasználó milyen szereppel rendelkezik. Amennyiben nem rendelkezik _adminisztrátor_-i joggal, a kérése elutasításra kerül. Ellenkező esetben megtörténik az adatok módosítása és ennek a sikerességétől függően, a felhasználó a megfelelő választ (illetve hibát) kapja.
 
 ![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/edit-user-data.png?raw=true)
 
 ## Felhasználó törlése
-
-A felhasználói adatok módosítását kezdeményező kérés a felhasználói adatkezelőhöz érkezik be. Először itt megtörténik a szerepek ellenőrzése, vagyis, hogy a felhasználó milyen szereppel rendelkezik. Amennyiben nem rendelkezik _adminisztrátor_-i joggal, a kérése elutasításra kerül. Ellenkező esetben megtörténik az adatok módosítása és ennek a sikerességétől függően, a felhasználó a megfelelő választ (illetve hibát) kapja.
 
 ![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/delete-user.png?raw=true)
 
