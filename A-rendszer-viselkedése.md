@@ -7,8 +7,11 @@ A regisztráció folyamatát egy felhasználó tudja kezdeményezni egy regisztr
 
 ![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/registration.png?raw=true)
 
-## Bejelentkezés
-...
+## Bejelentkezés - TODO ábráról hiányoznak a paraméterek
+
+A bejelentkezés folyamatát a felhasználó tudja kezdeményezni egy bejelentkezési kéréssel. A kérés a felhasználói adatkezelőhöz érkezik be. Itt nem történik szerepkör ellenőrzés, csupán a felhasználó bejelentkezési adatai kerülnek ellenőrzésre. Amennyiben ezek helyesek sikeres bejelentkezésről kap tájékoztatást a felhasználó, ellenkező esetben a bejelentkezési kérés elutasításra kerül.
+
+![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/login.png?raw=true)
 
 ## Felhasználói adatok módosítása
 
