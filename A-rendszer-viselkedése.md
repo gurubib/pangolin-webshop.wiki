@@ -42,6 +42,6 @@ A CAFF fájl letöltésével kapcsolatos kéréseket a fájlkezelő szolgálja k
 
 ## CAFF fájlhoz megjegyzés írása
 
-
+A megjegyzés írásához szükséges kérést a fájlkezelő szolgálja ki. A megjegyzéshez szüksége van még egyéb adatokra a felhasználóról (pl. megfelelő egyedi azonosító, ami a kérésben nem érkezik, mert a felhasználó azonosítása más adattal történik). A felhasználóról az adatokat a felhasználói adatkezelőtől tudja megszerezni, majd ezután elvégzi a megfelelő műveletet és az eredményről tájékoztatja a felhasználót.
 
 ![](https://github.com/gurubib/pangolin-webshop/blob/master/img/seq/comment_on_CAFF.png?raw=true)
