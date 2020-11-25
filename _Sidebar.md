@@ -13,3 +13,9 @@
 # Tesztelési terv
 
 1. [[Tesztelési terv]]
+
+# Dokumentáció
+
+1. [[Kliens]]
+1. [[Szerver]]
+1. [[Parser]]
