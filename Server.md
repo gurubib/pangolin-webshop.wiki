@@ -9,7 +9,7 @@
 - an existing file could not be overwritten by a new one
 - an existing username could not be overwritten by a new one
 - ROLEs -> admin can handle everything while simple users can not change their data and delete accounts (they has to ask the admin to do that)
-- admin 
-> admin role can only added from config
-> only one admin allowed
-> admin can not be modified and could not be deleted
+- admin  
+> admin role can only added from config  
+> only one admin allowed  
+> admin can not be modified and could not be deleted  
