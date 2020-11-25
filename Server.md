@@ -1,0 +1,4 @@
+- ssl
+- parser with hash
+- docker
+- jwt token authentication and logout
