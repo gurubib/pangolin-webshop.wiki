@@ -16,6 +16,6 @@
 
 # Dokumentáció
 
-1. [[Kliens]]
-1. [[Szerver]]
+1. [[Client]]
+1. [[Server]]
 1. [[Parser]]
