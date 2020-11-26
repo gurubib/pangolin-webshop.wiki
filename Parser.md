@@ -13,6 +13,8 @@ The parser uses the following constants as theoretical maximum values for the gi
 When parsing the value of the fields listed above, buffers are not dynamically allocated on the heap, they are created on the stack with the sizes of the given maximum values.
 
 ### Parsing:
+The Parser receives the name of a CAFF file as a command line argument. The output of the Parser is an animated file, which is placed in the same directory where the input file is.
+
 Parsing is done step-by-step. In each step, the value of the "next" field is parsed (copied into a variable from the file buffer). Before the copy, the availability of the to-be-copied bytes are checked, therefore it's not possible to over read the file buffer. Upon any kind of error, the parsing is terminated.
 
 1. Before the file is opened, initial checks are performed (existence of the file name as an argument, correctness of the extension, existence of the file).
