@@ -2,6 +2,12 @@
 ## SSL
 We rely on HTTPS to encrypt the communication between the user and the webserver. Usually one would buy a SSL certificate from a trusted CA (Certificate Authority), however due to convenience reasons we generated our own certificate (self-signed).
 
+## Authorization
+### User actions
+Before executing any action that can only be accessed by a logged-in user, the client checks whether the current session is that of a logged in user. 
+### Administrator actions
+Before executing any action that can only be accessed by an administrator, the client checks whether the session of the currently logged in user is that of the administrator.
+
 ## Validations
 ### Register
 * all fields are required (form cannot be submitted without them)
