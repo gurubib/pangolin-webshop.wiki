@@ -3,10 +3,22 @@ The server is a JAVA based Spring Boot REST API server. It handels the users' an
 
 ## Security considerations
 - **ssl -> HTTPS**:  
-- **parser with hash (change parser binary is not allowed)**:  
-- **docker**:  
-- **extract passwords and other secrets from configs**:  
-- **UUID**:
+- **Parser binary integrity check**:
+The parser binary is executed by the server every time a preview is required. The execution is done by the server using the shell calling the binary directly. The server expects it to be in a fixed place, with a fixed name. This can cause security issues. If the attacker were to change the parser binary with his own malicious binary (with the same name), the server would easily run it. In order to avoid this, we (the server application) checks the integrity of the binary every time before running it. The integrity check is done by generating a SHA3-256 hash from the parser binary and comparing it with the correct SHA3-256 of the original binary, which is embedded in the code az a constant (since it won't change unless the parser changes). If the newly made hash does not match with the given one, the server won't run the binary.
+  
+- **docker**:
+The deployment of the project is managed by Docker. There are three containers: client, server and database. Only the client is exposed to the word through a preconfigured port. The other two components only available inside the docker network. The client only accepts HTTPS communication. Inside the docker network the client and the server communicates through HTTP.
+
+The management of Docker containers is done with Docker Compose. Out docker compose file is configurable. The configuration can be given with a .env file next to the docker-compose.yml. This file contains key value pairs, which will be environment variables.
+
+- **extract passwords and other secrets from configs**:
+Normally passwords and other secrets would appear in the configuration files like docker-compose.yml or application.yml (configuration file of the server). To address this problem, in the place of secrets only environment variable references will appear. These environment variables will obtain their value from the previously mentioned .env file, which should be placed next to the docker-compose.yml file.
+
+- **Resources which are available through REST API only referenced by UUID**:
+If a resource is available through a REST API in most cases it needs an identifier value. This value is used by the clients of the API to reference the resource. One convenient - nevertheless naive - option would be the database ID of the corresponding resource. On one hand it is convenient since most resource entities have it by default. On the other hand it is naive since it can raise some security issues. One can use the API and retrieve resources and use the ID of these resources to obtain information about the system or other entities. For example if one knows that there is a given resource entity with the ID of 457 they could deduce that there is approx hundreds of resources from this type. Another problem with this ID 457, that the attacker could make an educated guess that there is a resource with the ID 458 or 456 or so on. This could result in unwanted resource access.
+
+In our application we assign UUIDs (Universally Unique IDentifiers) to each resources which can be accessed through one of our APIs. These identifiers are generated randomly and cannot be guessed easily as opposed to the the mostly serial database IDs.
+
 - **JWT token based authentication and logout:** the JWT tokens provides a stateless way to met authentication requirements on the required endpoints. Sadly the logout is has to be stateful since the only stateless way is when everyone will be logged out at the same time with an invalidation which is not acceptable in the application. We considered that the best way to perform the logout is a "blacklist" stored in the DB which provides a set from the tokens which expired and can not further used. Of course this list is maintained frequently because after the token really expired we do not need to store it in the blacklist.  
 - **repository interfaces and methods with naming convention (prevent SQL injections):** the server manipulate the database only from JPA with
 ```@Repository```
