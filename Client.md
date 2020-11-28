@@ -9,6 +9,7 @@ We rely on HTTPS to encrypt the communication between the user and the webserver
 * allow only alphanumeric characters in username
 * check if email has valid format
 * check if passwords match
+* checks if password has a minimum length of 6
 
 ### Login
 * all fields are required (form cannot be submitted without them)
@@ -17,6 +18,9 @@ We rely on HTTPS to encrypt the communication between the user and the webserver
 
 ### Comment
 * comments have a limit of maximum 100 characters
+
+### Search
+* queries have a limit of 20 characters
 
 # Demos
 ## User uploads file then comments
