@@ -5,9 +5,12 @@ We rely on HTTPS to encrypt the communication between the user and the webserver
 ## Authorization
 ### User actions
 Before executing any action that can only be accessed by a logged-in user, the client checks whether the current session is that of a logged in user. 
+
 ![alt text](https://github.com/gurubib/pangolin-webshop/blob/master/img/static_page_images/only_logged_in_error.png)
+
 ### Administrator actions
 Before executing any action that can only be accessed by an administrator, the client checks whether the session of the currently logged in user is that of the administrator.
+
 ![alt text](https://github.com/gurubib/pangolin-webshop/blob/master/img/static_page_images/only_admin_error.png)
 
 ## Validations
