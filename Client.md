@@ -3,7 +3,20 @@
 We rely on HTTPS to encrypt the communication between the user and the webserver. Usually one would buy a SSL certificate from a trusted CA (Certificate Authority), however due to convenience reasons we generated our own certificate (self-signed).
 
 ## Validations
+### Register
+* all fields are required (form cannot be submitted without them)
+* all text fields have a maximum character limit
+* allow only alphanumeric characters in username
+* check if email has valid format
+* check if passwords match
 
+### Login
+* all fields are required (form cannot be submitted without them)
+* all text fields have a maximum character limit
+* allow only alphanumeric characters in username
+
+### Comment
+* comments have a limit of maximum 100 characters
 
 # Demos
 ## User uploads file then comments
