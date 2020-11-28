@@ -1,4 +1,9 @@
-# Security
+# Security considerations
+## SSL
+We rely on HTTPS to encrypt the communication between the user and the webserver. Usually one would buy a SSL certificate from a trusted CA (Certificate Authority), however due to convenience reasons we generated our own certificate (self-signed).
+
+## Validations
+
 
 # Demos
 ## User uploads file then comments
