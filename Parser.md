@@ -25,3 +25,4 @@ Parsing is done step-by-step. In each step, the value of the "next" field is par
 6. When the expected number of blocks have been parsed, the parsing is successful only if the end of the file has been reached.
 
 ## Image generation:
+For generating gif files we used Magick++, which is the object-oriented C++ API to the ImageMagick image-processing library. From the parsed blocks we have animation blocks that defines the properties of the needed gif file. Iterating over them we can create a list of frames that allows us to create the gif file.
