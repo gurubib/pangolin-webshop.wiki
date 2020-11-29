@@ -2,7 +2,6 @@
 The server is a JAVA based Spring Boot REST API server. It handels the users' and the admin's use-cases and also generate the preview with the help of the [[Parser]] from the uploaded CAFF files.
 
 ## Security considerations
-- **ssl -> HTTPS**:  
 - **Parser binary integrity check**:
 The parser binary is executed by the server every time a preview is required. The execution is done by the server using the shell calling the binary directly. The server expects it to be in a fixed place, with a fixed name. This can cause security issues. If the attacker were to change the parser binary with his own malicious binary (with the same name), the server would easily run it. In order to avoid this, we (the server application) checks the integrity of the binary every time before running it. The integrity check is done by generating a SHA3-256 hash from the parser binary and comparing it with the correct SHA3-256 of the original binary, which is embedded in the code az a constant (since it won't change unless the parser changes). If the newly made hash does not match with the given one, the server won't run the binary.
   
